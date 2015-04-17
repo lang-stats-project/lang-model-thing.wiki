@@ -15,6 +15,8 @@ Look at number of
 
 ### Cohesion via NER Agreement, Nouns, POS Tags
 
+### Topic Models (trained on the Broadcast News Corpus)
+
 ### Use LibSVM or LibLinear Classifiers
 Write features that would be used for exponential models, and throw them into SVM/Linear classifiers...
 
